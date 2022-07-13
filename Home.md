@@ -25,7 +25,7 @@ ModelLayer:
    * Reservation
 
 UI:
-   * TextIO
    * ConsoleIO
-   * View
-   * Controller
+   * View (has-a console io)
+   * Controller (has-a view and service)
+   * MainMenuOption (enum)
